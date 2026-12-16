@@ -7,7 +7,7 @@ Cyber security graduate (BSc Hons, First Class, Lancaster University, 2026). I l
 - **[aws-hybrid-security-lab](https://github.com/ArtiplexCD/aws-hybrid-security-lab)**: an AWS environment built with Terraform, with CloudTrail, VPC flow logs and tested security alerts. It will later connect to an on-prem Open vSwitch lab over a site-to-site VPN.
 - Studying for **AWS Certified Solutions Architect – Associate**.
 
-### Selected projects
+### Some of my rojects
 
 - **DSSH: Dynamic Self-Scaling Honeynet** (final-year project). An OpenFlow controller spawns a fresh honeypot for every connection, as a Firecracker microVM or a Docker or Podman container. Snapshot-restored Firecracker clones are ready in about 1.0 s.
 - **P4 NAT and PAT**: static NAT and dynamic port address translation in the data plane, with a P4Runtime controller and in-switch TCP RST.
